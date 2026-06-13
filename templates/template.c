@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+// time complexity:  O()
+// space complexity: O()
 void loop() {
     
 }
